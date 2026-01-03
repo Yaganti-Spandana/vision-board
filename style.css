@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #fceabb, #f8b500);
+  text-align: center;
+}
+
+header {
+  margin: 20px 0;
+}
+
+h1 {
+  text-shadow: 2px 2px 6px #ff9800;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  background: #ff7043;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #ff5722;
+}
+
+.vision-board {
+  width: 60vw;
+  height: 70vh;
+  margin: auto;
+  border: 3px dashed #ff9800;
+  background: #fffde7;
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Common item style */
+.item {
+  position: absolute;
+  padding: 10px;
+  cursor: grab;
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.item:hover {
+  transform: scale(1.05);
+}
+
+/* Notes */
+.note {
+  max-width: 160px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+/* Image shapes */
+.square img {
+  width: 140px;
+}
+
+.circle img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.rounded img {
+  width: 140px;
+  border-radius: 20px;
+}
+
+.polaroid {
+  background: white;
+  padding: 10px 10px 25px;
+}
+
+.polaroid img {
+  width: 140px;
+}
+
+.center-year {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 120px;
+  font-weight: bold;
+  color: rgba(255, 152, 0, 0.2);
+  pointer-events: none; /* allows drag through it */
+  user-select: none;
+  text-shadow: 4px 4px 10px rgba(0,0,0,0.1);
+  z-index: 0;
+}
+
+/* Ensure items appear above 2026 */
+.item {
+  z-index: 2;
+}
